@@ -1,2 +1,2 @@
-# mkdir-my-hardhat-project
+# my-hardhat-project
 hardhat 学习
